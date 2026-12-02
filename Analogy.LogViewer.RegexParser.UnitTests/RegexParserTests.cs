@@ -27,7 +27,7 @@ namespace Analogy.LogViewer.Serilog.UnitTests
                 RegexParser.Managers.UserSettingsManager.UserSettings.Settings.RegexPatterns.Insert(0, regexPattern);
             }
 
-            var messages = await p.Process(fileName, cts.Token, forTesting);
+            var messages = await p.Process(fileName, forTesting, cts.Token);
             Assert.IsTrue(messages.Count() == 4);
         }
     }

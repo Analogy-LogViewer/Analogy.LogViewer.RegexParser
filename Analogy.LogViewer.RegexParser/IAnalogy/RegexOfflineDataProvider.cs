@@ -40,7 +40,7 @@ namespace Analogy.LogViewer.RegexParser.IAnalogy
             Parser = new AnalogyRegexParser(UserSettingsManager.UserSettings.Settings.RegexPatterns, updateUiAfterEachLine,
                 LogManager.Instance);
         }
-        public override async Task<IEnumerable<IAnalogyLogMessage>> Process(string fileName, CancellationToken token, ILogMessageCreatedHandler messagesHandler)
+        public override async Task<IEnumerable<IAnalogyLogMessage>> Process(string fileName, ILogMessageCreatedHandler messagesHandler, CancellationToken token)
         {
             if (CanOpenFile(fileName))
             {

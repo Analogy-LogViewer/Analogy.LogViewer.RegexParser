@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RootNamespace>Analogy.LogViewer.Serilog.UnitTests</RootNamespace>
     <AssemblyName>Analogy.LogViewer.Serilog.UnitTests</AssemblyName>
-    <TargetFrameworks>net9.0-windows</TargetFrameworks>
+    <TargetFramework>net11.0-windows</TargetFramework>
     <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
     <ReferencePath>$(ProgramFiles)\Common Files\microsoft shared\VSTT\$(VisualStudioVersion)\UITestExtensionPackages</ReferencePath>
     <IsCodedUITest>False</IsCodedUITest>
